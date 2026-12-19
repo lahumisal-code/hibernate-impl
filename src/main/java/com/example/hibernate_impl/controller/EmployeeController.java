@@ -1,0 +1,15 @@
+package com.example.hibernate_impl.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+@RequestMapping("/employee")
+public class EmployeeController {
+
+    @GetMapping("/test")
+    public String test(){
+        return "okk";
+    }
+
+}
+
